@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ComplaintPro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">ComplaintPro</div>
+    <div class="nav-links">
+        <button onclick="showSection('home')">Home</button>
+        <button onclick="showSection('report')">File Complaint</button>
+        <button onclick="openAdminLogin()">Admin</button>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section active">
+    <div class="hero">
+        <h1>Complaint Management System</h1>
+        <p>Report issues. Track progress. Ensure accountability.</p>
+        <button class="primary-btn" onclick="showSection('report')">File a Complaint</button>
+    </div>
+
+    <div class="info-cards">
+       <div class="info-card">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" />
+    <h3>IT Support</h3>
+    <p>System issues, software bugs, network or hardware failures.</p>
+</div>
+
+<div class="info-card">
+    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952" />
+    <h3>Maintenance</h3>
+    <p>Infrastructure, repairs, facilities, and utility concerns.</p>
+</div>
+
+<div class="info-card">
+    <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" />
+    <h3>Academic</h3>
+    <p>Academic services, resources, schedules, and queries.</p>
+</div>
+
+    </div>
+</section>
+
+<!-- REPORTER -->
+<section id="report" class="section">
+    <div class="panel">
+        <h2>File a Complaint</h2>
+        <form id="complaintForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="text" id="title" placeholder="Complaint Title" required>
+            <textarea id="description" placeholder="Describe the issue clearly" required></textarea>
+
+            <div class="row">
+                <select id="category">
+                    <option>IT</option>
+                    <option>Maintenance</option>
+                    <option>Academic</option>
+                </select>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+            </div>
+
+            <button class="primary-btn" type="submit">Submit Complaint</button>
+        </form>
+    </div>
+
+    <div class="panel">
+        <h2>Your Complaints</h2>
+        <div id="reporterList" class="card-list"></div>
+    </div>
+</section>
+
+<!-- ADMIN -->
+<section id="admin" class="section">
+    <div class="panel">
+        <h2>Admin Dashboard</h2>
+        <div id="adminList" class="card-list"></div>
+    </div>
+</section>
+
+<!-- ADMIN LOGIN MODAL -->
+<div id="adminModal" class="modal">
+    <div class="modal-box">
+        <h3>Admin Login</h3>
+        <input type="password" id="adminPassword" placeholder="Enter admin password">
+        <button class="primary-btn" onclick="adminLogin()">Login</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+}
+
+body {
+    background: #f4f6f9;
+    color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1f3c88;
+    color: white;
+    padding: 14px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.nav-links button {
+    background: transparent;
+    color: white;
+    border: none;
+    margin-left: 15px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nav-links button:hover {
+    text-decoration: underline;
+}
+
+/* SECTIONS */
+.section {
+    display: none;
+    padding: 40px;
+}
+
+.section.active {
+    display: block;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #1f3c88, #3a6ff7);
+    color: white;
+    padding: 70px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* BUTTON */
+.primary-btn {
+    background: #ff7a18;
+    color: white;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.primary-btn:hover {
+    background: #e8680c;
+}
+
+/* INFO CARDS */
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.info-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.info-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.info-card h3 {
+    padding: 15px;
+}
+
+.info-card p {
+    padding: 0 15px 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* PANELS */
+.panel {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+/* FORM */
+form input, form textarea, form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+/* CARDS */
+.card-list {
+    display: grid;
+    gap: 15px;
+}
+
+.card {
+    background: #f9fafc;
+    padding: 18px;
+    border-radius: 12px;
+    border-left: 5px solid #3a6ff7;
+}
+
+/* MODAL */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-box {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    width: 320px;
+}
+/* ADMIN BUTTONS */
+.admin-btn {
+    padding: 6px 12px;
+    margin-right: 6px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.admin-btn.assign {
+    background-color: #3a6ff7;
+    color: white;
+}
+
+.admin-btn.assign:hover {
+    background-color: #2a52d4;
+}
+
+.admin-btn.status {
+    background-color: #28a745;
+    color: white;
+}
+
+.admin-btn.status:hover {
+    background-color: #1e7e34;
+}
+
+.admin-btn.delete {
+    background-color: #dc3545;
+    color: white;
+}
+
+.admin-btn.delete:hover {
+    background-color: #a71d2a;
+}
+
+/* CARD STYLING */
+.card {
+    background: #ffffff;
+    padding: 18px 20px;
+    border-radius: 12px;
+    border-left: 5px solid #3a6ff7;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card small {
+    display: block;
+    margin-top: 6px;
+    color: #555;
+}
+
+.card strong {
+    font-size: 16px;
+    display: block;
+    margin-bottom: 8px;
+}
